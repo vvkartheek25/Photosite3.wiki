@@ -9,7 +9,7 @@ For Docker implementation we tried severarl methods like- Docker Desktop, Virtua
 
 On this dockerhub we create a repository and push our project into it.
 
-![](https://user-images.githubusercontent.com/55904811/75943279-6cd8ea00-5e49-11ea-9436-ca2e14604515.png)
+![](https://user-images.githubusercontent.com/55904811/76019260-4745f200-5ed6-11ea-9d2a-300f8448dbd7.png)
 
 We use the following commands to push the created image to the docker hub repository
 
@@ -39,6 +39,10 @@ Using these commands we install docker onto the instance and then pull it from t
 
 3.docker pull name/repository
 
+![](https://user-images.githubusercontent.com/55904811/76019135-18c81700-5ed6-11ea-867d-d8728e090662.png)
+
+![](https://user-images.githubusercontent.com/55904811/76019144-1c5b9e00-5ed6-11ea-9347-94cbe98ea037.png)
+
 **YouTube URL**
 
 Part1 Docker - https://www.youtube.com/watch?v=GEibgXQqheM
@@ -64,6 +68,5 @@ The solution to IP address changing is creating Elastic IPs. In EC2 we can creat
 
 In Amazon EC2 the user has to do most of the installation (of ruby, gems, etc.) and push/pull of images. In ElasticBeanstalk this is done automatically. Another difference is that EBS is completely free of cost unlike EC2.
 
-**What did not work for me**
-
-I successfully uploaded the image to docker hub, created the amazon ec2 instance, installed docker on it and pulled the image. But, I guess the image file on Amazon was broken/corrupted. I was getting a bundler warning while pushing but none of the online solutions helped this. While all other aspects of this project worked perfectly for me, I can't display it on the server. I tried all solutions given on various forums, but none helped.
+**Project Status**
+Successfully completed project. Indcluded all aspects - Docker push, Amazon Instance, Image pull and Application run.
