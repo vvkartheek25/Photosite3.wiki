@@ -51,6 +51,9 @@ Part2 Amazon EC2 - https://www.youtube.com/watch?v=ICmY4XlElio
 
 Part3 Issues and Solutions - https://www.youtube.com/watch?v=hcQxfWjEKbY
 
+UPDATE- Part4 - In part3 I talk about how the app didn't work. In this video I show the app workin on Amazon EC2
+LINK - https://youtu.be/oSiiYe8EkfU
+
 **Special Issue 1**
 When an instance stops running we can freeze it by using AMIs (Amazon Machine Image). This will store a state of the application and there won't be any data loss. For Complete implementation we need to create an Amazon S3 bucket and export this EC2 image to it. However, our account is free tier so this is not possible.
 
