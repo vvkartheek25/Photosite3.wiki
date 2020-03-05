@@ -24,6 +24,8 @@ We use the following commands to push the created image to the docker hub reposi
 5.docker push name/repository
 
 After doing this we launch an Amazon AWS EC2 instance.
+![](https://user-images.githubusercontent.com/55904811/76002346-54091c80-5ebb-11ea-8807-3d9cd56e0dfa.png)
+![](https://user-images.githubusercontent.com/55904811/76002355-59666700-5ebb-11ea-8b62-dc3308fde182.png)
 ![](https://user-images.githubusercontent.com/55904811/75943759-c0980300-5e4a-11ea-836d-07a95f47d181.png)
 
 Using the key pairs we open a putty ssh shell where we can get the image from docker hub.
@@ -55,6 +57,12 @@ When an instance stops running we can freeze it by using AMIs (Amazon Machine Im
 The solution to IP address changing is creating Elastic IPs. In EC2 we can create elastic IPs andallocate them to one instance. This way we can have the same IP even if the Instance stops or reeboots.
 
 ![](https://user-images.githubusercontent.com/55904811/75943770-c988d480-5e4a-11ea-9a2f-59ae103b0604.png)
+
+![](https://user-images.githubusercontent.com/55904811/76002372-5c615780-5ebb-11ea-9d2a-a0b688586bc4.png)
+
+**EC2 vs ElasticBeanstalk**
+
+In Amazon EC2 the user has to do most of the installation (of ruby, gems, etc.) and push/pull of images. In ElasticBeanstalk this is done automatically. Another difference is that EBS is completely free of cost unlike EC2.
 
 **What did not work for me**
 
